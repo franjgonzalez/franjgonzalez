@@ -13,17 +13,17 @@
 ## Tech-stack
 ### Languages
 <a href="#" align="center">
-  <img src="https://skillicons.dev/icons?i=java,python,php,js,kotlin&theme=light "/>
+  <img src="https://skillicons.dev/icons?i=java,php,js&theme=light "/>
 </a>
 
 ### Backend
 <a href="#" align="center">
-  <img src="https://skillicons.dev/icons?i=spring,hibernate,nodejs&theme=light "/>
+  <img src="https://skillicons.dev/icons?i=spring,laravel,hibernate,nodejs&theme=light "/>
 </a>
 
 ### Frontend
 <a href="#" align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,react,angular,nextjs,vue,tailwind,bootstrap&theme=light "/>
+  <img src="https://skillicons.dev/icons?i=html,css,react,django,nextjs,vue,tailwind,bootstrap&theme=light "/>
 </a>
 
 ### Database
